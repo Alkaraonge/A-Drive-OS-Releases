@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<title>A-Drive OS — التحكم من الموبايل</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#0b1220;color:#e5edf7;min-height:100vh;padding:max(16px,env(safe-area-inset-top)) 16px 24px}
+h1{font-size:20px;margin:4px 0 2px}
+small{opacity:.7}
+.card{background:#111a2e;border:1px solid #1f2b45;border-radius:18px;padding:14px;margin:12px 0}
+.st{display:flex;gap:10px;flex-wrap:wrap}
+.st div{flex:1;min-width:120px;background:#0b1220;border-radius:12px;padding:10px}
+.st b{display:block;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+button{font:inherit;border:0;border-radius:14px;padding:16px 10px;background:#1c2a47;color:inherit;font-weight:600;min-height:56px;cursor:pointer}
+button:active{transform:scale(.98)}
+.pri{background:#38bdf8;color:#05202e}
+.warn{background:#7c2d12}
+.row{display:flex;gap:10px;align-items:center}
+input[type=range]{flex:1}
+#log{font-size:13px;opacity:.8;line-height:1.7}
+a{color:#7dd3fc}
+.err{color:#fca5a5}
+</style>
+</head>
+<body>
+<h1>A-Drive OS</h1><small>التحكم بسيارتك من الموبايل — تطوير: أحمد عبد الكريم</small>
+<div id="nolink" class="card" hidden><b>ما مربوط بعد</b><p>من شاشة السيارة: المزيد ← التحكم من الموبايل ← فعّل، وبعدين صوّر الرمز بكاميرا موبايلك.</p></div>
+<div id="app" hidden>
+  <div class="card"><div class="st"><div><small>الحالة</small><b id="s-ok">—</b></div><div><small>الشحن</small><b id="s-batt">—</b></div><div><small>آخر رد</small><b id="s-at">—</b></div></div>
+    <p id="s-pos" style="margin:10px 0 0"></p></div>
+  <div class="card grid">
+    <button class="pri" data-c="lock">🔒 قفل السيارة</button><button data-c="unlock">🔓 فتح القفل</button>
+    <button data-c="ac_on">❄️ شغّل التكييف</button><button data-c="ac_off">⏻ طفي التكييف</button>
+    <button data-c="win_up">⬆ سد الشبابيك</button><button data-c="trunk_close">🧳 سد الصندوق</button>
+    <button data-c="hazard_on">⚠️ الإشارات</button><button data-c="hazard_off">إطفاء الإشارات</button>
+  </div>
+  <div class="card"><div class="row"><b>الحرارة</b><input id="t" type="range" min="16" max="32" step="0.5" value="22"><b id="tv">22°</b></div><button class="pri" style="width:100%;margin-top:10px" data-c="temp">شغّل التكييف بهاي الحرارة</button></div>
+  <div class="card"><button style="width:100%" data-c="status">📍 وين السيارة؟ وشكد الشحن؟</button></div>
+  <div class="card"><b>آخر الأوامر</b><div id="log"></div></div>
+  <small>يشتغل وقت ما شاشة السيارة شغّالة. كل أمر موقّع بمفتاح سري محفوظ بهذا الموبايل بس.</small>
+</div>
+<script>
+'use strict';
+const HOST = 'https://ntfy.sh/';
+const $ = s => document.querySelector(s);
+let cfg = null;
+(function load() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('t') && /^[0-9a-f]{64}$/.test(h.get('k') || '') && /^adrive-[0-9a-f]{24}$/.test(h.get('t'))) {
+    cfg = { t: h.get('t'), k: h.get('k') };
+    try { localStorage.setItem('adr', JSON.stringify(cfg)); } catch (e) { }
+    history.replaceState(null, '', location.pathname);   // the key does not stay in the address bar
+  } else { try { cfg = JSON.parse(localStorage.getItem('adr') || 'null'); } catch (e) { cfg = null; } }
+})();
+async function hmac(msg) {
+  const k = await crypto.subtle.importKey('raw', new Uint8Array(cfg.k.match(/../g).map(h => parseInt(h, 16))), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const s = await crypto.subtle.sign('HMAC', k, new TextEncoder().encode(msg));
+  return [...new Uint8Array(s)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function log(t, bad) { const d = document.createElement('div'); d.textContent = new Date().toLocaleTimeString() + ' — ' + t; if (bad) d.className = 'err'; $('#log').prepend(d); }
+async function send(c, n) {
+  const ts = Date.now(), nn = n == null ? '' : String(n);
+  const body = JSON.stringify({ c, n: nn, ts, mac: await hmac(JSON.stringify([ts, c, nn])) });
+  try { const r = await fetch(HOST + cfg.t, { method: 'POST', body }); log(r.ok ? 'انرسل: ' + c : 'ما انرسل (' + r.status + ')', !r.ok); }
+  catch (e) { log('ما كو إنترنت', true); }
+}
+async function onReply(raw) {
+  let w; try { w = JSON.parse(raw); } catch (e) { return; }
+  if (!w || !w.car || !w.iv || !w.ct) return;
+  let m;   // only your car can write a reply this key opens (AES-GCM)
+  try {
+    const k = await crypto.subtle.importKey('raw', new Uint8Array(cfg.k.match(/../g).map(h => parseInt(h, 16))), 'AES-GCM', false, ['decrypt']);
+    const u = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+    m = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u(w.iv) }, k, u(w.ct))));
+  } catch (e) { return; }
+  $('#s-ok').textContent = m.ok ? '✓ ' + m.cmd : '✗ ' + m.cmd;
+  $('#s-batt').textContent = m.batt != null ? m.batt + '%' : '—';
+  $('#s-at').textContent = new Date(m.ts).toLocaleTimeString();
+  const p = m.pos || (m.park && [m.park[0], m.park[1]]);
+  $('#s-pos').innerHTML = p ? '📍 <a target="_blank" rel="noopener" href="https://maps.google.com/?q=' + (+p[0]) + ',' + (+p[1]) + '">مكان السيارة على الخريطة</a>' : '';
+  log((m.ok ? 'السيارة نفّذت: ' : 'السيارة رفضت: ') + m.cmd, !m.ok);
+}
+if (!cfg) $('#nolink').hidden = false;
+else {
+  $('#app').hidden = false;
+  document.body.addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; const c = b.dataset.c; if (c === 'unlock' && !confirm('فتح قفل السيارة من بعيد؟')) return; send(c, c === 'temp' ? $('#t').value : null); });
+  $('#t').addEventListener('input', e => $('#tv').textContent = e.target.value + '°');
+  try { const es = new EventSource(HOST + cfg.t + '-r/sse'); es.onmessage = ev => { try { const d = JSON.parse(ev.data); if (d.event === 'message') onReply(d.message); } catch (e) { } }; } catch (e) { }
+  send('status');
+}
+</script>
+</body>
+</html>
