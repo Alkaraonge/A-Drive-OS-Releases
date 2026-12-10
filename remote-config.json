@@ -17,8 +17,8 @@
     "notes": "A-Drive OS 1.5.0 — A-Radio بدل الراديو، متجر A-Store، إصلاح التنقل، قائمة تطبيقات أسرع"
   },
   "web": {
-    "v": 11,
+    "v": 12,
     "minCode": 7,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.5.0/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/web-12/web.zip"
   }
 }
