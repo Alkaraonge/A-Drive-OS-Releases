@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.4.1",
-  "latestCode": 6,
+  "latest": "1.5.0",
+  "latestCode": 7,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.4.1/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.4.1 — الشعار والأيقونة الجديدة + الفحص الشامل الحقيقي",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.5.0/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.5.0 — A-Radio بدل الراديو، متجر A-Store، إصلاح التنقل، قائمة تطبيقات أسرع",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.4.1",
-    "latestCode": 6,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.4.1/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.4.1 — الشعار والأيقونة الجديدة + الفحص الشامل الحقيقي"
+    "latest": "1.5.0",
+    "latestCode": 7,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.5.0/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.5.0 — A-Radio بدل الراديو، متجر A-Store، إصلاح التنقل، قائمة تطبيقات أسرع"
   },
   "web": {
-    "v": 10,
-    "minCode": 6,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/web-10/web.zip"
+    "v": 11,
+    "minCode": 7,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.5.0/web.zip"
   }
 }
