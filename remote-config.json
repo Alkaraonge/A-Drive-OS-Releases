@@ -1,0 +1,24 @@
+{
+  "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
+  "latest": "1.0.0",
+  "latestCode": 1,
+  "minVersion": "1.0.0",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.0.0/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.0.0 — حماية أقوى لتقارير المطوّر",
+  "notice": "",
+  "rollout": 100,
+  "paused": false,
+  "whatsapp": "",
+  "carMap": {},
+  "pending": {
+    "latest": "1.0.0",
+    "latestCode": 1,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.0.0/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.0.0 — حماية أقوى لتقارير المطوّر"
+  },
+  "web": {
+    "v": 2,
+    "minCode": 1,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.0.0/web.zip"
+  }
+}
