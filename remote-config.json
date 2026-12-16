@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.6.1",
-  "latestCode": 9,
+  "latest": "1.6.2",
+  "latestCode": 10,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.1/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.6.1 — يتنصّب على شاشات BYD من الفلاش: توقيع كلاسيكي + الواجهة الرئيسية تتفعل عند الطلب",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.2/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.6.2 — شاشات السيارات القديمة: أحجام صحيحة، لوحات واضحة، العربي أولاً، تحديث الواجهة من زر التحديث",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.6.1",
-    "latestCode": 9,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.1/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.6.1 — يتنصّب على شاشات BYD من الفلاش: توقيع كلاسيكي + الواجهة الرئيسية تتفعل عند الطلب"
+    "latest": "1.6.2",
+    "latestCode": 10,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.2/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.6.2 — شاشات السيارات القديمة: أحجام صحيحة، لوحات واضحة، العربي أولاً، تحديث الواجهة من زر التحديث"
   },
   "web": {
-    "v": 15,
-    "minCode": 9,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/web-15/web.zip"
+    "v": 16,
+    "minCode": 10,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.2/web.zip"
   }
 }
