@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.6.4",
-  "latestCode": 12,
+  "latest": "1.6.5",
+  "latestCode": 13,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.4/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.6.4 — الكاميرات الحية داخل تصميم صفحات الكاميرات، خطوط توجيه، ربط الكاميرات",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.5/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.6.5 — تنبيهات صوتية من حساسات السيارة الحقيقية مع أولوية الصوت، تحديث تلقائي للواجهة والنسخ",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.6.4",
-    "latestCode": 12,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.4/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.6.4 — الكاميرات الحية داخل تصميم صفحات الكاميرات، خطوط توجيه، ربط الكاميرات"
+    "latest": "1.6.5",
+    "latestCode": 13,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.5/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.6.5 — تنبيهات صوتية من حساسات السيارة الحقيقية مع أولوية الصوت، تحديث تلقائي للواجهة والنسخ"
   },
   "web": {
-    "v": 18,
-    "minCode": 12,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.4/web.zip"
+    "v": 19,
+    "minCode": 13,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.5/web.zip"
   }
 }
