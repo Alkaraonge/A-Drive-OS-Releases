@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.6.6",
-  "latestCode": 14,
+  "latest": "1.6.7",
+  "latestCode": 15,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.6/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.6.6 — مزامنة الصوت بالاتجاهين ويا السيارة",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.7/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.6.7 — شاشات أضعف وأقدم: JS متوافق، وضع خفيف، حارس الشاشة السودة، تسجيل الطفي، مساعد الصيانة الذكي",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.6.6",
-    "latestCode": 14,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.6/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.6.6 — مزامنة الصوت بالاتجاهين ويا السيارة"
+    "latest": "1.6.7",
+    "latestCode": 15,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.7/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.6.7 — شاشات أضعف وأقدم: JS متوافق، وضع خفيف، حارس الشاشة السودة، تسجيل الطفي، مساعد الصيانة الذكي"
   },
   "web": {
-    "v": 20,
-    "minCode": 14,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.6/web.zip"
+    "v": 21,
+    "minCode": 15,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.7/web.zip"
   }
 }
