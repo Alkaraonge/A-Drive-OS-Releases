@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.6.3",
-  "latestCode": 11,
+  "latest": "1.6.4",
+  "latestCode": 12,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.3/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.6.3 — توافق شاشات السيارات القديمة (CSS منخفض، إضافات تشغيل، حد لحجم الأيقونات، تقرير قدرات الشاشة)",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.4/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.6.4 — الكاميرات الحية داخل تصميم صفحات الكاميرات، خطوط توجيه، ربط الكاميرات",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.6.3",
-    "latestCode": 11,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.3/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.6.3 — توافق شاشات السيارات القديمة (CSS منخفض، إضافات تشغيل، حد لحجم الأيقونات، تقرير قدرات الشاشة)"
+    "latest": "1.6.4",
+    "latestCode": 12,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.4/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.6.4 — الكاميرات الحية داخل تصميم صفحات الكاميرات، خطوط توجيه، ربط الكاميرات"
   },
   "web": {
-    "v": 17,
-    "minCode": 11,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.3/web.zip"
+    "v": 18,
+    "minCode": 12,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.4/web.zip"
   }
 }
