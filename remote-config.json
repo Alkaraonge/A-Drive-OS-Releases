@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.6.8",
-  "latestCode": 16,
+  "latest": "1.6.9",
+  "latestCode": 17,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.8/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.6.8 — شاشات WebView 66 (Qin Plus / Seal 5): تحويل min/max/clamp و translate/scale/rotate، التطبيقات المضمّنة متوافقة، إعادة محاولة التحميل، شاشة إنقاذ بالتشخيص",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.9/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.6.9 — أداء: قراءة السيارة بالخلفية، صور 1920 للشاشات العادية، أولوية محرك العرض، وضع خفيف تلقائي حسب سرعة الشاشة",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.6.8",
-    "latestCode": 16,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.8/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.6.8 — شاشات WebView 66 (Qin Plus / Seal 5): تحويل min/max/clamp و translate/scale/rotate، التطبيقات المضمّنة متوافقة، إعادة محاولة التحميل، شاشة إنقاذ بالتشخيص"
+    "latest": "1.6.9",
+    "latestCode": 17,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.9/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.6.9 — أداء: قراءة السيارة بالخلفية، صور 1920 للشاشات العادية، أولوية محرك العرض، وضع خفيف تلقائي حسب سرعة الشاشة"
   },
   "web": {
-    "v": 22,
-    "minCode": 16,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.8/web.zip"
+    "v": 23,
+    "minCode": 17,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.6.9/web.zip"
   }
 }
