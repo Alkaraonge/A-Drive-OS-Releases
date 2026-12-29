@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.7.5",
-  "latestCode": 23,
+  "latest": "1.7.6",
+  "latestCode": 24,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.5/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.7.5 — عدادات حية: المدى وضغط الإطارات والحرارة الخارجية (قراءة الإطارات من السيارة وجلب الطقس) فوق نفس التصميم",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.6/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.7.6 — عدادات لكل السيارات: G-Force حقيقي من حساس الحركة (مع احتياطي GPS)، وبوابة بيانات الإطارات الخاصة بالسيارة",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.7.5",
-    "latestCode": 23,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.5/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.7.5 — عدادات حية: المدى وضغط الإطارات والحرارة الخارجية (قراءة الإطارات من السيارة وجلب الطقس) فوق نفس التصميم"
+    "latest": "1.7.6",
+    "latestCode": 24,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.6/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.7.6 — عدادات لكل السيارات: G-Force حقيقي من حساس الحركة (مع احتياطي GPS)، وبوابة بيانات الإطارات الخاصة بالسيارة"
   },
   "web": {
-    "v": 30,
-    "minCode": 23,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.5/web.zip"
+    "v": 31,
+    "minCode": 24,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.6/web.zip"
   }
 }
