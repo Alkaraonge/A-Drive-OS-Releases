@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.7.7",
-  "latestCode": 25,
+  "latest": "1.7.8",
+  "latestCode": 26,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.7/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.7.7 — يضبط على كل نسب شاشات السيارات: التدوير يقتصر على الموبايل الحقيقي (أصغر بُعد ≤520)، وشاشات السيارات تتموضع بالوسط بدون تخربط",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.7.8 — تحصين كل نسب شاشات السيارات + تحكم «ضبط الشاشة» (تلقائي/ملء/تدوير/تمديد)",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.7.7",
-    "latestCode": 25,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.7/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.7.7 — يضبط على كل نسب شاشات السيارات: التدوير يقتصر على الموبايل الحقيقي (أصغر بُعد ≤520)، وشاشات السيارات تتموضع بالوسط بدون تخربط"
+    "latest": "1.7.8",
+    "latestCode": 26,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.7.8 — تحصين كل نسب شاشات السيارات + تحكم «ضبط الشاشة» (تلقائي/ملء/تدوير/تمديد)"
   },
   "web": {
-    "v": 32,
-    "minCode": 25,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.7/web.zip"
+    "v": 33,
+    "minCode": 26,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/web.zip"
   }
 }
