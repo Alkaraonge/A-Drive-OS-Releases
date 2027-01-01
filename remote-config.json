@@ -12,13 +12,13 @@
   "carMap": {},
   "pending": {
     "latest": "1.7.8",
-    "latestCode": 26,
+    "latestCode": 27,
     "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.7.8 — تحصين كل نسب شاشات السيارات + تحكم «ضبط الشاشة» (تلقائي/ملء/تدوير/تمديد)"
+    "notes": "A-Drive OS 1.7.9 — حارس التشغيل لشاشات السيارات (جيلي Flyme Auto): شاشة إنقاذ أصلية بتقرير الجهاز إذا الواجهة ما ظهرت خلال 12 ثانية، تشغيل تلقائي بالرسم البرمجي بعد فشلين، وإيقاف حلقة انهيار محرك العر"
   },
   "web": {
-    "v": 33,
-    "minCode": 26,
+    "v": 34,
+    "minCode": 27,
     "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/web.zip"
   }
 }
