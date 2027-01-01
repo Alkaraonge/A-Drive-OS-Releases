@@ -1,24 +1,24 @@
 {
   "_comment": "إعدادات A-Drive OS عن بُعد — عدّل هذا الملف بمستودع A-Drive-OS-Releases وكل الشاشات تتبعه خلال دقائق بدون تحديث",
-  "latest": "1.7.8",
-  "latestCode": 27,
+  "latest": "1.7.10",
+  "latestCode": 28,
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/A-Drive-OS.apk",
-  "notes": "A-Drive OS 1.7.9 — حارس التشغيل لشاشات السيارات (جيلي Flyme Auto): شاشة إنقاذ أصلية بتقرير الجهاز إذا الواجهة ما ظهرت خلال 12 ثانية، تشغيل تلقائي بالرسم البرمجي بعد فشلين، وإيقاف حلقة انهيار محرك العر",
+  "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.10/A-Drive-OS.apk",
+  "notes": "A-Drive OS 1.7.10 — تشغيل أضمن على شاشات السيارات مثل جيلي جلكسي: شاشة إنقاذ إذا الشاشة ظلت سوداء وتشغيل تلقائي بدون كرت الشاشة",
   "notice": "",
   "rollout": 100,
   "paused": false,
   "whatsapp": "",
   "carMap": {},
   "pending": {
-    "latest": "1.7.8",
-    "latestCode": 27,
-    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/A-Drive-OS.apk",
-    "notes": "A-Drive OS 1.7.9 — حارس التشغيل لشاشات السيارات (جيلي Flyme Auto): شاشة إنقاذ أصلية بتقرير الجهاز إذا الواجهة ما ظهرت خلال 12 ثانية، تشغيل تلقائي بالرسم البرمجي بعد فشلين، وإيقاف حلقة انهيار محرك العر"
+    "latest": "1.7.10",
+    "latestCode": 28,
+    "apk": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.10/A-Drive-OS.apk",
+    "notes": "A-Drive OS 1.7.10 — تشغيل أضمن على شاشات السيارات مثل جيلي جلكسي: شاشة إنقاذ إذا الشاشة ظلت سوداء وتشغيل تلقائي بدون كرت الشاشة"
   },
   "web": {
-    "v": 34,
-    "minCode": 27,
-    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.8/web.zip"
+    "v": 35,
+    "minCode": 28,
+    "url": "https://github.com/Alkaraonge/A-Drive-OS-Releases/releases/download/v1.7.10/web.zip"
   }
 }
